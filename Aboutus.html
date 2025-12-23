@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Sitestylesheet.css">
+    <link rel="stylesheet" href="About.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <title>Book Haven Bookstore</title>
+</head>
+<body>
+    <!--Desktop menu-->
+    <header>
+        <nav>
+            <section class="NavArea" id="nav">
+                <div class="Logo" id="logo" ><img id="logoid" src="Assets/store logo.png"></div>
+
+                <div class="LogoText" id="logo-text"><h1>Book Haven Bookstore</h1></div>
+
+                <div class="NavBar" id="nav-bar">
+                    <a href="index.html" id="dlinksid"  style="text-decoration: none;">Home</a>
+                    <a href="Gallery.html" id="dlinksid"  style="text-decoration: none;" >Gallery</a>
+                    <a href="Blog.html" id="dlinksid" style="text-decoration: none;">Blog</a>
+                </div>
+            </section>
+
+    <!--Mobile menu-->
+            <section class="mobile-menu">
+                <div class="mobile-logo" ><img id="mini-logo" src="Assets/store logo.png"></div>
+    
+    <!--Hamburger menu button-->
+                <div id="Tmenu">
+                    <button class="MenuToggle" id="menu-toggle">
+                        <span class="hamburger-icon">&#9776;</span>
+                    </button>
+                </div>
+
+                <div class="MobileLinks">
+                    <a href="index.html" id="mlinksid"  style="text-decoration: none;">Home</a>
+                    <a href="Gallery.html" id="mlinksid"  style="text-decoration: none;" >Gallery</a>
+                    <a href="Blog.html" id="mlinksid"  style="text-decoration: none;">Blog</a>
+                </div> 
+            </section>
+        </nav>
+    </header>
+
+    <main>
+        <section class="MainContent" id="about">
+            <div>
+                <p>Book Haven Bookstore is a local treasure for book enthusiasts, 
+                offering a diverse selection of books, magazines, journals, and office supplies. 
+                With a deep-rooted commitment to fostering literary exploration and a love for reading,
+                it is embarking on the creation of an online presence that mirrors its dedication to the world of words.
+                Serving a broad audience of book lovers and knowledge seekers, 
+                its central goal is to amplify its visibility, cultivate a vibrant literary community, 
+                and simplify the process of book inquiries and purchases. 
+                Its target audience comprises avid readers, students, and individuals in search of high-quality reading materials and office essentials.
+                Book Haven Bookstore’s website theme revolves around celebrating the written word, 
+                creating an inviting digital space that encourages literary discovery, and supporting intellectual growth.
+                </p>
+                
+                <div class="LineBreakAbout"></div>
+
+                <h2 id="op">Hours of Operation:</h2>
+                <ul id="hours">
+                    <il><span>M</span>onday–<span>F</span>riday: 9am- 8pm.</il>
+                    <il><span>S</span>aturday: 10am- 6pm.</il>
+                    <il><span>S</span>unday: 11am- 5pm.</il>
+                </ul>
+            </div>
+
+            <div class="LineBreak"></div>
+
+            <div class="ClientFeedback">
+                <form class="user-input" id="usermessage">
+                    <label for="first-name" id="fnamelabel">First name:</label><br>
+                    <input type="text" id="fn" name="first-name" placeholder="John" style="padding:0 0 0 1em;" ><br><br>
+                    <label for="last-name" id="lnamelabel">Last name:</label><br>
+                    <input type="text" id="ln" name="last-name" placeholder="Doe" style="padding: 0 0 0 1em;"><br><br>
+                    <label for="email" id="emailabel">Enter Email address:</label><br>
+                    <input type="hidden" name="_subject" value="Customer Email">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="email" id="email" name="email" placeholder="JohnDoe@email.com" style="padding: 0 0 0 1em;" required><br><br>
+                    <label for="message-area" id="messagelabel">Message:</label><br>
+                    <textarea name="message-area" id="ma" rows="20"  cols="40" placeholder="Enter message." style="padding: 1em;"></textarea><br>
+                    <input type="submit" id="submit-button" value="Submit">
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+    <!--Social Media-->
+        <section class="Footer">
+            <div><h4>Social media</h4></div>
+            <div class="Social">
+                    <a  href="https://www.tiktok.com/en/"><img id="sml" src="Assets/tiktok_logo_black.png"></a>
+                    <a   href="https://www.instagram.com"><img id="sml"  src="Assets/instagram_logo_black.png"></a>
+                    <a   href="https://www.twitch.tv"><img id="sml"  src="Assets/twitch_logo_black.png"></a>
+                    <a   href="https://www.youtube.com"><img id="sml"  src="Assets/youtube_logo_black.png"></a>
+            </div>
+        </section>
+
+        <div class="LineBreak"></div>
+
+        <section class="FooterInfo">
+
+           <div class="NewsLetter">
+                <form class="user-input" id="news-letter">
+                    <label id="newsletter" for="newletter">Subscribe to Newsletter</label><br>
+                    <input type="email" id="nl" name="email" placeholder="Email" style="padding:0 0 0 1em;" required>
+                    <input id="submit" type="submit" value="&#9993">
+                </form>
+            </div>
+
+            <div class="Popup Hidden" id="popup">
+                <div class="PopupContent">
+                    <p>Thanks for subscribing.</p>
+                    <button id="closepopup">close</button>
+                </div>
+            </div>
+
+            <div id="quick-links">Site Links</div>
+
+            <ul class="QuickLinks">
+                <li><a href="index.html" style="text-decoration: none;">Home</a></li>
+                <li><a href="Gallery.html" style="text-decoration: none;">Gallery</a></li>
+                <li><a href="Aboutus.html" style="text-decoration: none;">About</a></li>
+                <li><a href="Blog.html" style="text-decoration: none;">Blog</a></li>
+            </ul>
+
+             <h2 id="operation">Hours of Operation:</h2>
+            <ul id="hoo">
+                <il>Monday–Friday: 9 a.m. to 8 p.m.</il>
+                <il>Saturday: 10 a.m. to 6 p.m.</il>
+                <il>Sunday: 11 a.m. to 5 p.m.</il>
+            </ul>
+
+            <div class="LineBreak"></div>
+
+            <ul class="LastInfo">
+                <li>2025,</li>
+                <li>Book Haven Bookstore inc,</li>
+                <li>All rights reserved,</li>
+                <li><a href="index.html" style="text-decoration: none;">Terms of use</a></li>
+            </ul>
+        </section>
+    </footer>
+
+    <script src="Sitejavascript.js"></script>
+</body>
+</html>

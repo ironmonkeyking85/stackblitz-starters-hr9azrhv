@@ -1,0 +1,42 @@
+.Article{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 375px);
+    justify-content: center;
+    margin-top: 2%;
+    margin-bottom: 8%;
+    row-gap: 20px;
+    column-gap: 10px;
+}
+
+.Article:hover{
+
+}
+
+.ArticleContent{
+    border: 2px solid #FFF7EE;
+    border-radius: 10px;
+    padding: 5% 0% 10% 0%;
+}
+
+#title{
+    display: flex;
+    justify-content: center;
+}
+
+#date{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2%;
+}
+
+img{
+    
+    padding-left: 2%;
+    padding-right: 3%;
+}
+
+#blurb{
+    display: flex;
+    justify-content: center;
+    padding: 3%;
+}

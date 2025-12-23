@@ -1,0 +1,381 @@
+html{
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    overflow-x: hidden;
+    background-color: #2e4057;
+    color: #C1CFD6;
+    font-family: "Roboto", Arial;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.NavArea{
+    display: flex;
+    background-color: #EE583F;
+    border-bottom:solid 1px #FFF7EE;
+}
+
+
+
+.Social{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #FFF7EE;
+    width: 100vw;
+    height: auto;
+}
+
+.FooterInfo{
+    color: #2e4057;
+    margin: 0;
+    padding: 0;
+}
+
+.NewsLetter{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#newsletter{
+    font-size: 30px;
+}
+
+#nl{
+    width: 600px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+#submit{
+    
+    
+    font-size: 25px;
+    padding: 0px 10px 10px 10px;
+    background-color: #2e4057;
+    color: #FFF7EE;
+}
+
+
+
+.Footer p{
+    font-size: 30px;
+    margin-left: 45%;
+    padding: none;
+}
+
+.Social #sml{
+    width: 80px;
+    height: auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+ #quick-links{
+        padding-left: 48%;
+    }
+
+.FooterInfo ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    justify-content: center;
+}
+
+.Footer h4{
+    border-top:1px solid #FFF7EE;
+}
+
+.FooterInfo li{
+    margin: 1% 0% 0% 0%;
+}
+
+.LineBreak{
+    width: 100vw;
+    height: 4px;
+    background-image: linear-gradient(270deg, #FFF7EE 20%, #2e4057); 
+   
+}
+
+#operation{
+    margin-left: 20%;
+    padding-left: 20%;
+    padding-bottom: 1%;
+    padding-top: 1%;
+    
+}
+
+#hoo{
+    display: grid;
+    padding-left: 6%;
+    padding-bottom: 20px;
+}
+
+.LastInfo{
+    font-size: 10px;
+    opacity: 0.7;
+}
+/*========newletter=====*/
+.Popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  color:#C1CFD6 ;
+}
+
+.PopupContent{
+  background: #2e4057;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 250px;
+}
+
+.PopupContent button {
+  margin-top: 1rem;
+  background-color:#EE583F ;
+  color:#C1CFD6 ;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.Hidden {
+  display: none;
+}
+
+
+/* ============================================================
+NAVBAR RESPONSIVE VISIBILITY
+===============================================================*/
+@media (max-width: 1370px) {
+    .Logo,
+    .NavArea {
+        display: none;
+    }
+}
+
+@media (min-width: 1369px) {
+    .mobile-menu {
+        display: none;
+    }
+}
+
+/* ============================================================
+NAVAREA DESKTOP VEIW
+===============================================================*/
+
+#logoid{
+    width: 80px;
+    height: auto;
+    padding: 10px 5px 0px 5px;
+}
+
+#logo-text h1{
+    width: 400px;
+    padding: 30px 10px 10px 5px;
+    font-size: 30px;
+}
+
+#nav-bar{
+    align-content: center;
+    justify-content: space-around;
+}
+
+.NavBar{
+    position: static;
+    width: 100%;
+}
+
+.NavBar a{
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 20px;
+}
+
+.NavBar a:hover{
+    color: #FFF7EE;
+    font-size: 25px;
+    letter-spacing: 5px;
+    background-image: linear-gradient(270deg, #EE583F 20%, #2e4057);
+    border-radius: 10px;
+}
+
+.Social a:hover #sml{
+    width: 100px;
+    height: auto;
+    background-color: #EE583F;
+    box-shadow: 10px 10px 20px #2e4057;
+}
+
+.FooterInfo{
+    flex-direction: row;
+    font-size: 16px;
+    background-color: #FFF7EE;
+}
+
+
+
+@media(max-width: 2050px){
+    .NavBar{
+        position: static;
+        width: 100%;
+        padding-top: 20px;
+        margin-left: 48%;
+    }
+}
+
+/* ============================================================
+NAVAREA MOBILE VEIW
+===============================================================*/
+.mobile-menu{
+    grid-row: 1;
+    width: 100%;
+    border-bottom: solid 1px #FFF7EE;
+}
+.mobile-logo{
+    margin-left: 10.5%;
+    padding-top: 1%;
+   
+}
+
+#mini-logo{
+    width: 200px;
+
+}
+#Tmenu{
+    height: 2px;
+}
+
+.MenuToggle{
+    position:relative;
+    border: none;
+    font-size: 100px;
+    margin-left: 85%;
+    top: -1.8em;
+    background-color:#2e4057 ;
+}
+
+
+
+.MobileLinks{
+    display: none;
+    flex-direction: column;
+    position: static;
+    font-size: 100px;
+    background-color: #FFF7EE;
+    width: 100vw;
+}
+
+#mlinksid{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    border: solid 6px #2e4057;
+    padding: 25px 50px 0px 50px;
+    color:#2e4057;
+    height: 200px;  
+}
+
+
+
+@media(max-width: 600px){
+   
+
+     .MenuToggle{
+        margin-left: 70%;
+    } 
+    
+    .MobileLinks{
+        width: 100vw;
+    }
+
+    .Social{
+        flex-direction: column;
+    }
+
+    #mlinksid{
+        align-content: center;
+        justify-content: center;
+    }
+
+    .Social #sml{
+        display: grid;
+        width:200px;
+        height: auto;
+        padding: 20px 50px 20px 50px;
+        margin-left: 26%;
+        margin-top: 2%;
+        border: dotted 2px #2e4057;
+        justify-content: center;
+    }
+
+    #smlabel{
+        margin-left: 18%;
+    }
+
+    .Footer p{
+        font-size: 40px;
+        margin-left: 30%;
+        padding-top: 8px;
+    }
+
+
+    .QuickLinks a{
+       padding: 1px;
+    }
+
+    #nl{
+    width: 250px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+    #quick-links{
+        padding-left: 45%;
+    }
+
+    .FooterInfo ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        list-style: none;
+        width: 100vw;
+        height: 4vh;
+        padding-bottom: none;
+        background-color: #FFF7EE;
+    }
+
+
+    #operation{
+    font-size: 20px;
+    padding-left: 10%;
+    
+}
+
+#hoo{
+    display: flex;
+    font-size: 16px;
+    padding-bottom: 4em;
+}
+
+}
+
+

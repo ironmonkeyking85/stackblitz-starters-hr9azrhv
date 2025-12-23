@@ -1,0 +1,156 @@
+body{
+    font-family: "Roboto", Arial;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#about{
+    padding: 2%;
+    width: 100vw;
+    height: auto;
+    background-image: url(Assets/store\ logo\ bg.png); 
+    background-repeat: no-repeat;
+    background-size: 600px;
+    padding-bottom: 8em;
+   
+}
+
+#about p{
+    font-size: 25px;
+    padding-left: 35%;
+    line-height: 2;
+    
+}
+
+p::first-letter{
+    font-size: 60px;
+    color:#EE583F ;
+}
+
+.Footer h4{
+    font-size: 30px;
+    padding-left: 45%;
+    line-height: 2;
+    
+}
+
+#about h2{
+    font-size: 40px;
+    padding-top: 50px;
+    padding-left: 35%;
+}
+
+#about ul{
+    display: grid;
+    padding: 20px;
+    font-size: 25px;
+    letter-spacing: 2px;
+    padding-left: 35%;
+}
+
+#hours{
+    line-height: 1.6;
+}
+
+#hours span{
+    color: #EE583F;
+    font-size: 40px;
+}
+
+.ClientFeedback{
+    display: grid;
+    justify-content: center;
+    padding-top: 5em;
+}
+
+#submit-button{
+    width: 600px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+#submit-button{
+    background-color: #EE583F;
+    color:#FFF7EE;
+    font-size: 30px;
+}
+
+#fn{
+    width: 600px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+#ln{
+    width: 600px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+#email{
+    width: 600px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+#ma{
+    width: 600px;
+    border-radius: 10px;
+}
+
+#fnamelabel{
+    padding-left: 2em;
+}
+
+#lnamelabel{
+    padding-left: 2em;
+}
+
+#emailabel{
+    padding-left: 2em;
+}
+
+#messagelabel{
+    padding-left: 2em;
+}
+
+
+@media(max-width: 600px){
+
+    #about{
+        padding-right: 20%;
+        background-image: none;
+    }
+
+    .Footer h4{
+    padding-left: 35%;
+    
+    }
+
+    .user-input{
+        display: grid;
+        margin-left: 4.2em;
+    }
+
+    #fn{
+        width: 325px;
+    }
+
+    #ln{
+        width: 325px;
+    }
+
+    #email{
+        width: 325px;
+    }
+
+    #ma{
+        width: 325px;
+    }
+
+    #submit-button{
+        width: 325px;
+    }
+
+   
+}

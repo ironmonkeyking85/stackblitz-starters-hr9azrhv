@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Sitestylesheet.css">
+    <link rel="stylesheet" href="Gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <title>Book Haven Bookstore</title>
+</head>
+<body>
+    <!--Desktop menu-->
+    <header>
+        <nav>
+            <section class="NavArea" id="nav">
+                <div class="Logo" id="logo" ><img id="logoid" src="Assets/store logo.png"></div>
+
+                <div class="LogoText" id="logo-text"><h1>Book Haven Bookstore</h1></div>
+
+                <div class="NavBar" id="nav-bar">
+                    <a href="index.html" id="dlinksid"  style="text-decoration: none;">Home</a>
+                    <a href="Aboutus.html" id="dlinksid"  style="text-decoration: none;">About</a>
+                    <a href="Blog.html" id="dlinksid" style="text-decoration: none;">Blog</a>
+                </div>
+            </section>
+
+    <!--Mobile menu-->
+            <section class="mobile-menu">
+                <div class="mobile-logo" ><img id="mini-logo" src="Assets/store logo.png"></div>
+    
+    <!--Hamburger menu button-->
+                <div id="Tmenu">
+                    <button class="MenuToggle" id="menu-toggle">
+                        <span class="hamburger-icon">&#9776;</span>
+                    </button>
+                </div>
+
+                <div class="MobileLinks">
+                    <a href="index.html" id="mlinksid"  style="text-decoration: none;">Home</a>
+                    <a href="Aboutus.html" id="mlinksid"  style="text-decoration: none;">About</a>
+                    <a href="Blog.html" id="mlinksid"  style="text-decoration: none;">Blog</a>
+                </div> 
+            </section>
+        </nav>
+    </header>
+
+    <main>
+        <section class="MainContent" id="gallery">
+
+            <div>
+                <button class="ShoppingCart" id="viewcart">VIEW SHOPPING CART</button>
+            <!---veiw cart popup-->
+                <div class="Cart Hidden" id="cartpopup">
+                    <div class="CartContentpopup">
+                    <h2>Shopping cart</h2>
+                    <h6 id="itemsadded"></h6>   
+                    <h6 id="pricedisplay"></h6>
+                    <button id="exitcart">close</button>
+                    <button id="process">Process Order</button>
+                    <button id="clear">Clear cart</button>
+                </div>
+             </div>
+            </div>
+            
+            <div class="Products" >
+                <div class="StoreFront"id="shopgallery">
+                   <img src="Assets/Client3_Book1.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle1">Book 1</h2>
+                   <p class="Price" id="item1">$26.25</p>
+                   <button class="btn" id="addtocart1">ADD TO CART</button>
+                </div> 
+                  <div class="StoreFront">
+                   <img src="Assets/Client3_Book2.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle2">Book 2</h2>
+                   <p class="Price" id="item2">$55.00</p>
+                   <button class="btn" id="addtocart2">ADD TO CART</button>
+                </div>
+                   <div class="StoreFront">
+                   <img src="Assets/Client3_Book3.png" width="200px" id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle3">Book 3</h2>
+                   <p class="Price" id="item3">$30.50</p>
+                   <button class="btn" id="addtocart3">ADD TO CART</button>
+                </div>
+                   <div class="StoreFront">
+                   <img src="Assets/Client3_Magazine1.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle4">Magazine 1</h2>
+                   <p class="Price" id="item4">$10.00</p>
+                   <button class="btn" id="addtocart4">ADD TO CART</button>
+                </div>
+                  <div class="StoreFront">
+                   <img src="Assets/Client3_Magazine2.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle5">Magazine 2</h2>
+                   <p class="Price"id="item5" >$15.50</p>
+                   <button class="btn" id="addtocart5">ADD TO CART</button>
+                </div>
+                  <div class="StoreFront">
+                   <img src="Assets/Client3_Magazine3.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle6">Magazine 3</h2>
+                   <p class="Price"id="item6" >$12.90</p>
+                   <button class="btn" id="addtocar6t">ADD TO CART</button>
+                </div>
+                  <div class="StoreFront">
+                   <img src="Assets/Client3_Notebook.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle7">Notebook</h2>
+                   <p class="Price" id="item7">$5.99</p>
+                   <button class="btn" id="addtocart7">ADD TO CART</button>
+                </div>
+                  <div class="StoreFront">
+                   <img src="Assets/Client3_Stickers.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle8">Stickers</h2>
+                   <p class="Price">$3.00</p>
+                   <button class="btn" id="addtocart8" id="item8">ADD TO CART</button>
+                </div>
+                  <div class="StoreFront">
+                   <img src="Assets/Client3_ToteBag.png" width="200px"  id="bestsellers" alt="bestsellerlink">
+                   <h2 class="Name" id="booktitle9">ToteBag</h2>
+                   <p class="Price" id="item9">$60.50</p>
+                   <button class="btn" id="addtocart9">ADD TO CART</button>
+                </div>
+
+                <!---Shopping cart popup-->
+                <div class="AddedtoCart Hidecart" id="incartpopup">
+                    <div class="incartpopupContent">
+                        
+                        <p>Item added<br> to cart</p>
+                        <button id="close">close</button>
+                    </div>
+                </div>
+            </div>
+
+    </main>
+
+    <footer>
+    <!--Social Media-->
+        <section class="Footer">
+            <div><h4>Social media</h4></div>
+            <div class="Social">
+                    <a  href="https://www.tiktok.com/en/"><img id="sml" src="Assets/tiktok_logo_black.png"></a>
+                    <a   href="https://www.instagram.com"><img id="sml"  src="Assets/instagram_logo_black.png"></a>
+                    <a   href="https://www.twitch.tv"><img id="sml"  src="Assets/twitch_logo_black.png"></a>
+                    <a   href="https://www.youtube.com"><img id="sml"  src="Assets/youtube_logo_black.png"></a>
+            </div>
+        </section>
+
+        <div class="LineBreak"></div>
+
+        <section class="FooterInfo">
+
+             <div class="NewsLetter">
+                <form class="user-input" id="news-letter">
+                    <label id="newsletter" for="newletter">Subscribe to Newsletter</label><br>
+                    <input type="email" id="nl" name="email" placeholder="Email" style="padding:0 0 0 1em;" required>
+                    <input id="submit" type="submit" value="&#9993">
+                </form>
+            </div>
+
+            <div class="Popup Hidden" id="popup">
+                <div class="PopupContent">
+                    <p>Thanks for subscribing.</p>
+                    <button id="closepopup">close</button>
+                </div>
+            </div>
+
+            <div id="quick-links">Site Links</div>
+
+            <ul class="QuickLinks">
+                <li><a href="index.html" style="text-decoration: none;">Home</a></li>
+                <li><a href="Gallery.html" style="text-decoration: none;">Gallery</a></li>
+                <li><a href="Aboutus.html" style="text-decoration: none;">About</a></li>
+                <li><a href="Blog.html" style="text-decoration: none;">Blog</a></li>
+            </ul>
+
+             <h2 id="operation">Hours of Operation:</h2>
+            <ul id="hoo">
+                <il>Monday–Friday: 9 a.m. to 8 p.m.</il>
+                <il>Saturday: 10 a.m. to 6 p.m.</il>
+                <il>Sunday: 11 a.m. to 5 p.m.</il>
+            </ul>
+
+            <div class="LineBreak"></div>
+
+            <ul class="LastInfo">
+                <li>2025,</li>
+                <li>Book Haven Bookstore inc,</li>
+                <li>All rights reserved,</li>
+                <li><a href="index.html" style="text-decoration: none;">Terms of use</a></li>
+            </ul>
+        </section>
+    </footer>
+
+    <script src="Sitejavascript.js"></script>
+</body>
+</html>
